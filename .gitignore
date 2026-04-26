@@ -1,0 +1,27 @@
+# C++ binaries and objects
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+
+# Build directories
+build/
+bin/
+obj/
+debug/
+release/
+
+# IDE files (VS Code, Visual Studio)
+.vscode/
+.vs/
+*.user
+*.suo
+
+# BMad temporary files (Nếu có)
+*.log
+.agent/logs/
+.agent/skills/
